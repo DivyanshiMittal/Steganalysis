@@ -1,0 +1,19 @@
+
+
+tensorflow
+
+opencv-python
+
+numpy
+
+scikit-learn
+
+tqdm
+
+Pillow
+
+# New libraries for the server:
+
+flask
+
+flask-cors
